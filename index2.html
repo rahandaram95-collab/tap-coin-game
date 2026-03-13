@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tap Coin</title>
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:#f2f2f2;
+}
+button{
+  font-size:30px;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Tap Coin</h1>
+<h2 id="score">Score: 0</h2>
+
+<button onclick="tap()">Tap Pi</button>
+
+<script>
+let score = 0;
+
+function tap(){
+  score++;
+  document.getElementById("score").innerText = "Score: " + score;
+}
+</script>
+
+</body>
+</html>
